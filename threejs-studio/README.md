@@ -2,7 +2,14 @@
 
 Make Three.js animations and export them as MP4.
 
-## Set up your computer
+## Use it from an iPad
+
+Nothing to install. In the Claude app, start a cloud session on this repository
+and describe the animation: subject, length, horizontal or vertical, any text or
+sound. Claude makes the scene, exports it and sends the MP4 in the chat, where
+you can save it to Photos or Files. The steps below are only for a computer.
+
+## Set up a computer (optional)
 
 1. Install Node.js (20 or newer), FFmpeg and Git.
 
