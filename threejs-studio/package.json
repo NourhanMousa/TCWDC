@@ -1,0 +1,17 @@
+{
+  "name": "threejs-studio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node scripts/check.js",
+    "preview": "node scripts/preview.js",
+    "render": "node scripts/render.js"
+  },
+  "dependencies": {
+    "playwright": "1.63.0",
+    "three": "0.188.0"
+  }
+}
